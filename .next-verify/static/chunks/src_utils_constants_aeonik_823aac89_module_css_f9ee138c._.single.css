@@ -1,0 +1,54 @@
+/* [project]/src/utils/constants/aeonik_823aac89.module.css [app-client] (css) */
+@font-face {
+  font-family: aeonik;
+  src: url("../media/AeonikPro_Light-s.p.2fa0d4bb.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: aeonik;
+  src: url("../media/AeonikPro_Regular-s.p.673b68c7.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: aeonik;
+  src: url("../media/AeonikPro_Medium-s.p.7feee55f.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: aeonik;
+  src: url("../media/AeonikPro_Bold-s.p.2b9b5721.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: aeonik;
+  src: url("../media/AeonikPro_Black-s.p.46801571.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 900;
+}
+
+@font-face {
+  font-family: aeonik Fallback;
+  src: local(Arial);
+  ascent-override: 92.71%;
+  descent-override: 20.71%;
+  line-gap-override: 0.0%;
+  size-adjust: 101.4%;
+}
+
+.aeonik_823aac89-module__BsKVaq__className {
+  font-family: aeonik, aeonik Fallback;
+}
+
+.aeonik_823aac89-module__BsKVaq__variable {
+  --font-aeonik: "aeonik", "aeonik Fallback";
+}
+
+/*# sourceMappingURL=src_utils_constants_aeonik_823aac89_module_css_f9ee138c._.single.css.map*/

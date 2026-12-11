@@ -1,0 +1,15 @@
+{
+  "pages": {},
+  "app": {
+    "[project]/src/app/_not-found/page": [
+      "static/media/AeonikPro_Bold-s.p.2b9b5721.woff2",
+      "static/media/AeonikPro_Medium-s.p.7feee55f.woff2",
+      "static/media/AeonikPro_Regular-s.p.673b68c7.woff2",
+      "static/media/AeonikPro_Light-s.p.2fa0d4bb.woff2",
+      "static/media/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw-s.p.7273e049.woff2",
+      "static/media/AeonikPro_Black-s.p.46801571.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pagesUsingSizeAdjust": false
+}

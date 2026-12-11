@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/onboarding/route": "app/api/onboarding/route.js",
+  "/api/register/route": "app/api/register/route.js",
+  "/api/onboarding/status/route": "app/api/onboarding/status/route.js",
+  "/api/user/profile/route": "app/api/user/profile/route.js",
+  "/api/sync-user/route": "app/api/sync-user/route.js",
+  "/icon.png/route": "app/icon.png/route.js",
+  "/page": "app/page.js",
+  "/(auth)/auth-callback/page": "app/(auth)/auth-callback/page.js",
+  "/(auth)/sign-up/page": "app/(auth)/sign-up/page.js",
+  "/hives/page": "app/hives/page.js",
+  "/(auth)/sign-in/page": "app/(auth)/sign-in/page.js",
+  "/onboarding/page": "app/onboarding/page.js",
+  "/hives/[notebookId]/page": "app/hives/[notebookId]/page.js"
+}
